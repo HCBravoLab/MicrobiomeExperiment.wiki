@@ -1,6 +1,6 @@
 # Accomplishments at the inaugural Hack-a-thon
 
-Present: Hector with lab members Jay and Nate, Levi and Marcel, and Joey Paulson remotely)
+Present: Hector with lab members Jay and Nate, Levi and Marcel, and Joey McMurdie remotely)
 
 * Defined the MicrobiomeExperiment class. Contains SummarizedExperiment but requires a MicrobiomeFeatures class rowData. MicrobiomeFeatures contains metagenomeFeatures defined in the mgFeatures package with added constructor. It contains DataFrame and adds slots for a phylo-class tree and sequences.
 * Constructor
