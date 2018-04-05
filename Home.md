@@ -17,4 +17,5 @@ Present: Hector with lab members Jay and Nate, Levi and Marcel, and Joey McMurdi
 * phylo and MicrobiomeFeatures extractors
 * See phyloseq-basics vignette, implement functions not synonymous with SummarizedExperiment alternatives
 * Make a phyloseq cheat sheet that Joey can use for migration 
+* Look at [adephylo package](https://cran.r-project.org/web/packages/adephylo/vignettes/adephylo.pdf)
 * See issues on HCBravoLab/MicrobiomeExperiment
